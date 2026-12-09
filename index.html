@@ -297,6 +297,18 @@
   .dot { width:6px; height:6px; border-radius:50%; }
   .dot.r{background:#ff5f57;} .dot.y{background:#ffbd2e;} .dot.g{background:#28c941;}
   .demo-site-hero { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:20px; position:relative; }
+  /* ── MOCKUPS REALES (laptop + celular) ── */
+  .mk { position:absolute; inset:0; overflow:hidden; background:var(--mk-bg); }
+  .mk::before { content:''; position:absolute; inset:0; background:radial-gradient(circle at 70% 30%, var(--mk-glow) 0%, transparent 60%); opacity:.55; pointer-events:none; }
+  .mk-laptop { position:absolute; left:5%; top:15%; width:72%; border-radius:10px 10px 4px 4px; overflow:hidden; background:#111; box-shadow:0 18px 40px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.1); }
+  .mk-bar { height:20px; display:flex; align-items:center; gap:5px; padding:0 9px; background:#1c1c1e; }
+  .mk-bar i { width:7px; height:7px; border-radius:50%; display:block; }
+  .mk-bar i:nth-child(1){background:#ff5f57} .mk-bar i:nth-child(2){background:#febc2e} .mk-bar i:nth-child(3){background:#28c840}
+  .mk-url { margin-left:8px; flex:1; height:12px; background:rgba(255,255,255,.08); border-radius:6px; font-size:.5rem; color:rgba(255,255,255,.5); display:flex; align-items:center; padding:0 8px; font-style:normal; white-space:nowrap; overflow:hidden; }
+  .mk-laptop img { display:block; width:100%; height:auto; aspect-ratio:16/10; object-fit:cover; object-position:top; transition:transform .6s cubic-bezier(.16,1,.3,1); }
+  .mk-phone { position:absolute; right:5%; bottom:-8%; width:20%; border-radius:16px; border:3px solid #0b0b0c; background:#000; overflow:hidden; box-shadow:0 14px 34px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.18); }
+  .mk-phone img { display:block; width:100%; height:auto; aspect-ratio:390/844; object-fit:cover; transition:transform .6s cubic-bezier(.16,1,.3,1); }
+  .demo-card:hover .mk-laptop img, .demo-card:hover .mk-phone img { transform:scale(1.04); }
   .demo-restaurant .demo-site-hero { background:linear-gradient(135deg,#1a0a00,#2d1000); }
   .demo-restaurant .demo-site-hero::before { content:'🌮'; font-size:3.5rem; position:absolute; top:12px; right:16px; opacity:0.3; }
   .demo-estetica .demo-site-hero { background:linear-gradient(135deg,#0a0015,#1a0a2e); }
@@ -735,30 +747,9 @@
       <div style="position:absolute;top:14px;left:14px;z-index:10;background:linear-gradient(135deg,var(--orange),var(--red));color:#fff;font-size:0.68rem;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:5px 12px;border-radius:20px;box-shadow:0 4px 16px rgba(255,92,0,0.4)">✅ Cliente real</div>
       <div class="demo-preview" style="cursor:pointer" onclick="window.open('https://www.thecapitalsalad.com','_blank')">
         <div class="demo-preview-label">🔗 Toca para visitar</div>
-        <div class="demo-preview-inner" style="background:linear-gradient(135deg,#0a1a05,#0d2208)">
-          <div class="demo-nav-bar">
-            <div class="dot r"></div><div class="dot y"></div><div class="dot g"></div>
-            <div style="flex:1;background:rgba(255,255,255,0.06);border-radius:3px;height:10px;margin-left:8px;display:flex;align-items:center;padding:0 8px">
-              <span style="font-size:0.5rem;color:rgba(255,255,255,0.4)">thecapitalsalad.com</span>
-            </div>
-          </div>
-          <div class="demo-site-hero" style="background:linear-gradient(160deg,#071a03,#0f2d08)">
-            <!-- Decorative salad emoji bg -->
-            <div style="position:absolute;top:8px;right:12px;font-size:3rem;opacity:0.2">🥗</div>
-            <div style="position:absolute;bottom:8px;left:10px;font-size:2rem;opacity:0.15">🫒</div>
-            <!-- Logo area -->
-            <div style="background:linear-gradient(135deg,rgba(255,255,255,0.08),rgba(255,255,255,0.03));border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:10px 20px;margin-bottom:10px">
-              <div style="font-family:serif;font-size:1.1rem;font-weight:700;color:#c8e6a0;letter-spacing:2px;text-transform:uppercase">THE CAPITAL</div>
-              <div style="font-family:serif;font-size:1.6rem;font-weight:900;color:#7dc442;letter-spacing:1px">SALAD</div>
-            </div>
-            <div style="font-size:0.6rem;color:rgba(200,230,160,0.7);letter-spacing:2px;text-transform:uppercase;margin-bottom:12px">Come fresco, come rico 🥗</div>
-            <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-bottom:12px">
-              <span style="background:rgba(125,196,66,0.15);border:1px solid rgba(125,196,66,0.3);padding:3px 10px;border-radius:20px;font-size:0.58rem;color:#a8d878">🥗 Ensaladas</span>
-              <span style="background:rgba(125,196,66,0.15);border:1px solid rgba(125,196,66,0.3);padding:3px 10px;border-radius:20px;font-size:0.58rem;color:#a8d878">🫙 Bowls</span>
-              <span style="background:rgba(125,196,66,0.15);border:1px solid rgba(125,196,66,0.3);padding:3px 10px;border-radius:20px;font-size:0.58rem;color:#a8d878">🥤 Bebidas</span>
-            </div>
-            <div style="background:linear-gradient(135deg,#4a9a1a,#7dc442);border-radius:6px;padding:6px 18px;font-size:0.65rem;font-weight:800;color:#fff;text-transform:uppercase;letter-spacing:1px">Ver Menú Completo</div>
-          </div>
+        <div class="mk" style="--mk-bg:linear-gradient(135deg,#0a1a05,#0d2208);--mk-glow:rgba(125,196,66,.35)">
+          <div class="mk-laptop"><div class="mk-bar"><i></i><i></i><i></i><span class="mk-url">🔒 thecapitalsalad.com</span></div><img src="img/capital-desk.webp" width="1200" height="750" loading="lazy" alt="Menú digital de The Capital Salad en computadora"></div>
+          <div class="mk-phone"><img src="img/capital-mob.webp" width="390" height="844" loading="lazy" alt="Menú digital de The Capital Salad en celular"></div>
         </div>
       </div>
       <div class="demo-info">
@@ -776,39 +767,9 @@
       <div style="position:absolute;top:14px;left:14px;z-index:10;background:linear-gradient(135deg,var(--orange),var(--red));color:#fff;font-size:0.68rem;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:5px 12px;border-radius:20px;box-shadow:0 4px 16px rgba(255,92,0,0.4)">✅ Cliente real</div>
       <div class="demo-preview" style="cursor:pointer" onclick="window.open('https://www.academiademusicamariko.com','_blank')">
         <div class="demo-preview-label">🔗 Toca para visitar</div>
-        <div class="demo-preview-inner" style="background:linear-gradient(135deg,#05001a,#0d0028)">
-          <div class="demo-nav-bar">
-            <div class="dot r"></div><div class="dot y"></div><div class="dot g"></div>
-            <div style="flex:1;background:rgba(255,255,255,0.06);border-radius:3px;height:10px;margin-left:8px;display:flex;align-items:center;padding:0 8px">
-              <span style="font-size:0.5rem;color:rgba(255,255,255,0.4)">academiademusicamariko.com</span>
-            </div>
-          </div>
-          <div class="demo-site-hero" style="background:linear-gradient(160deg,#06001f,#110038);text-align:center;position:relative;overflow:hidden">
-            <!-- decorative music notes bg -->
-            <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:5rem;opacity:0.06;letter-spacing:8px;pointer-events:none">🎵🎶🎵</div>
-            <div style="position:absolute;top:8px;right:10px;font-size:1.8rem;opacity:0.18">🎹</div>
-            <div style="position:absolute;bottom:8px;left:8px;font-size:1.5rem;opacity:0.15">🎸</div>
-            <!-- Yamaha badge -->
-            <div style="background:rgba(255,0,0,0.18);border:1px solid rgba(255,60,60,0.35);border-radius:6px;padding:3px 12px;font-size:0.55rem;font-weight:800;letter-spacing:2px;color:#ff8080;text-transform:uppercase;margin-bottom:8px;display:inline-block">YAMAHA MUSIC SCHOOL</div>
-            <!-- Logo area -->
-            <div style="margin-bottom:6px">
-              <div style="font-size:1.5rem;font-weight:900;color:#fff;letter-spacing:1px;text-shadow:0 0 20px rgba(180,100,255,0.6)">MARIKO</div>
-              <div style="font-size:0.6rem;letter-spacing:3px;color:rgba(200,160,255,0.7);text-transform:uppercase">Academia de Música</div>
-            </div>
-            <!-- Classes tags -->
-            <div style="display:flex;gap:5px;flex-wrap:wrap;justify-content:center;margin:10px 0">
-              <span style="background:rgba(150,80,255,0.15);border:1px solid rgba(150,80,255,0.3);padding:3px 9px;border-radius:20px;font-size:0.56rem;color:#c89cff">🎹 Piano</span>
-              <span style="background:rgba(150,80,255,0.15);border:1px solid rgba(150,80,255,0.3);padding:3px 9px;border-radius:20px;font-size:0.56rem;color:#c89cff">🎸 Guitarra</span>
-              <span style="background:rgba(150,80,255,0.15);border:1px solid rgba(150,80,255,0.3);padding:3px 9px;border-radius:20px;font-size:0.56rem;color:#c89cff">🎤 Canto</span>
-              <span style="background:rgba(150,80,255,0.15);border:1px solid rgba(150,80,255,0.3);padding:3px 9px;border-radius:20px;font-size:0.56rem;color:#c89cff">🥁 Batería</span>
-            </div>
-            <div style="background:linear-gradient(135deg,#7b2fff,#b44fff);border-radius:6px;padding:6px 18px;font-size:0.65rem;font-weight:800;color:#fff;text-transform:uppercase;letter-spacing:1px;box-shadow:0 4px 16px rgba(120,40,255,0.4)">Inscríbete Ahora</div>
-            <!-- Google + Maps indicators -->
-            <div style="display:flex;gap:8px;justify-content:center;margin-top:10px">
-              <span style="font-size:0.55rem;color:rgba(255,255,255,0.4);background:rgba(255,255,255,0.05);padding:2px 8px;border-radius:10px">📍 Google Maps</span>
-              <span style="font-size:0.55rem;color:rgba(255,255,255,0.4);background:rgba(255,255,255,0.05);padding:2px 8px;border-radius:10px">🔍 En Google</span>
-            </div>
-          </div>
+        <div class="mk" style="--mk-bg:linear-gradient(135deg,#05001a,#0d0028);--mk-glow:rgba(150,80,255,.4)">
+          <div class="mk-laptop"><div class="mk-bar"><i></i><i></i><i></i><span class="mk-url">🔒 academiademusicamariko.com</span></div><img src="img/mariko-desk.webp" width="1200" height="750" loading="lazy" alt="Sitio web de Mariko Yamaha Music School en computadora"></div>
+          <div class="mk-phone"><img src="img/mariko-mob.webp" width="390" height="844" loading="lazy" alt="Sitio web de Mariko Yamaha Music School en celular"></div>
         </div>
       </div>
       <div class="demo-info">
@@ -825,26 +786,9 @@
       <div style="position:absolute;top:14px;left:14px;z-index:10;background:linear-gradient(135deg,var(--orange),var(--red));color:#fff;font-size:0.68rem;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:5px 12px;border-radius:20px;box-shadow:0 4px 16px rgba(255,92,0,0.4)">✅ Cliente real</div>
       <div class="demo-preview" style="cursor:pointer" onclick="window.open('https://redgymmexico.com','_blank')">
         <div class="demo-preview-label">🔗 Toca para visitar</div>
-        <div class="demo-preview-inner" style="background:#0a0000">
-          <div class="demo-nav-bar">
-            <div class="dot r"></div><div class="dot y"></div><div class="dot g"></div>
-            <div style="flex:1;background:rgba(255,255,255,0.06);border-radius:3px;height:10px;margin-left:8px;display:flex;align-items:center;padding:0 8px">
-              <span style="font-size:0.5rem;color:rgba(255,255,255,0.4)">redgymmexico.com</span>
-            </div>
-          </div>
-          <div class="demo-site-hero" style="background:linear-gradient(160deg,#0d0000,#1a0000);position:relative;overflow:hidden">
-            <div style="position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(180,0,0,0.04) 0px,rgba(180,0,0,0.04) 1px,transparent 1px,transparent 8px);pointer-events:none"></div>
-            <div style="position:absolute;top:6px;right:10px;font-size:2rem;opacity:0.1">💪</div>
-            <div style="font-size:0.48rem;letter-spacing:3px;color:rgba(255,80,80,0.6);text-transform:uppercase;margin-bottom:8px">EST. CD. OBREGÓN · SONORA · MX</div>
-            <div style="font-family:'Bebas Neue',sans-serif;font-size:2.2rem;font-weight:900;color:#CC0000;letter-spacing:4px;text-shadow:0 0 20px rgba(200,0,0,0.5);line-height:1;margin-bottom:4px">RED GYM</div>
-            <div style="font-size:0.6rem;font-weight:900;color:rgba(255,255,255,0.85);letter-spacing:1px;text-transform:uppercase;margin-bottom:14px">NO ES PARA TODOS.</div>
-            <div style="display:flex;gap:16px;justify-content:center;margin-bottom:14px">
-              <div style="text-align:center"><div style="font-family:'Bebas Neue',sans-serif;font-size:1.2rem;color:#CC0000;line-height:1">+800</div><div style="font-size:0.48rem;color:rgba(255,255,255,0.4);letter-spacing:1px;text-transform:uppercase">Guerreros</div></div>
-              <div style="text-align:center"><div style="font-family:'Bebas Neue',sans-serif;font-size:1.2rem;color:#CC0000;line-height:1">+10</div><div style="font-size:0.48rem;color:rgba(255,255,255,0.4);letter-spacing:1px;text-transform:uppercase">Años</div></div>
-              <div style="text-align:center"><div style="font-family:'Bebas Neue',sans-serif;font-size:1.2rem;color:#CC0000;line-height:1">5AM</div><div style="font-size:0.48rem;color:rgba(255,255,255,0.4);letter-spacing:1px;text-transform:uppercase">Abrimos</div></div>
-            </div>
-            <div style="background:#CC0000;border-radius:4px;padding:6px 20px;font-size:0.6rem;font-weight:900;color:#fff;text-transform:uppercase;letter-spacing:2px">PASE DE PRUEBA GRATIS</div>
-          </div>
+        <div class="mk" style="--mk-bg:linear-gradient(135deg,#120000,#2a0000);--mk-glow:rgba(255,0,0,.35)">
+          <div class="mk-laptop"><div class="mk-bar"><i></i><i></i><i></i><span class="mk-url">🔒 redgymmexico.com</span></div><img src="img/redgym-desk.webp" width="1200" height="750" loading="lazy" alt="Sitio web de Red Gym en computadora"></div>
+          <div class="mk-phone"><img src="img/redgym-mob.webp" width="390" height="844" loading="lazy" alt="Sitio web de Red Gym en celular"></div>
         </div>
       </div>
       <div class="demo-info">
