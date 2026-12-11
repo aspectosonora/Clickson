@@ -269,6 +269,51 @@ h1,h2,h3{font-family:'Bebas Neue',sans-serif;letter-spacing:0.5px;}
 .ej-link:hover{background:rgba(255,92,0,0.2);}
 @media(max-width:900px){.ej-grid{grid-template-columns:1fr 1fr!important;}} @media(max-width:560px){.ej-grid{grid-template-columns:1fr!important;max-width:340px;}}
 
+
+/* casos reales: telefono con sitio en vivo */
+#casos{padding:70px 6% 30px;border-top:1px solid rgba(255,255,255,0.05);}
+.cs-head{text-align:center;max-width:640px;margin:0 auto 54px;}
+.cs-case{display:grid;grid-template-columns:1.05fr 0.95fr;gap:56px;align-items:center;max-width:1080px;margin:0 auto 80px;--acc:#FF5C00;}
+.cs-case.flip{grid-template-columns:0.95fr 1.05fr;}
+.cs-case.flip .cs-copy{order:2;}
+.cs-case.sush{--acc:#E02424;--acc-soft:rgba(224,36,36,0.14);}
+.cs-case.chila{--acc:#FFE51F;--acc-soft:rgba(255,229,31,0.13);}
+.cs-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:0.74rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--acc);margin-bottom:16px;}
+.cs-eyebrow::before{content:'';width:9px;height:9px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px var(--acc-soft);}
+.cs-brand{display:flex;align-items:center;gap:14px;margin-bottom:18px;}
+.cs-brand-logo{width:64px;height:64px;border-radius:16px;background:#111;border:1px solid rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;padding:8px;flex-shrink:0;}
+.cs-brand-logo img{max-width:100%;max-height:100%;object-fit:contain;}
+.cs-brand-name{font-family:'Bebas Neue',sans-serif;font-size:1.5rem;letter-spacing:0.5px;line-height:1;}
+.cs-brand-tag{font-size:0.78rem;color:var(--text-muted);margin-top:4px;}
+.cs-title{font-size:clamp(2.1rem,4.2vw,3.3rem);line-height:1;margin-bottom:14px;}
+.cs-title span{color:var(--acc);}
+.cs-lead{font-size:1rem;color:var(--text-muted);line-height:1.65;max-width:480px;margin-bottom:22px;}
+.cs-lead strong{color:var(--text);}
+.cs-list{list-style:none;display:grid;gap:12px;margin-bottom:26px;}
+.cs-list li{display:flex;gap:13px;align-items:flex-start;}
+.cs-ic{width:38px;height:38px;border-radius:11px;background:var(--acc-soft);display:flex;align-items:center;justify-content:center;font-size:1.05rem;flex-shrink:0;}
+.cs-list strong{display:block;font-size:0.95rem;margin-bottom:2px;}
+.cs-list small{display:block;font-size:0.82rem;color:var(--text-muted);line-height:1.45;}
+.cs-open{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,0.2);color:var(--text);padding:13px 22px;border-radius:10px;font-weight:800;font-size:0.9rem;text-decoration:none;transition:all 0.25s;}
+.cs-open:hover{border-color:var(--acc);color:var(--acc);}
+.cs-phone-col{display:flex;flex-direction:column;align-items:center;position:relative;}
+.cs-phone-col::before{content:'';position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,var(--acc-soft),transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none;}
+.cs-phone{position:relative;width:min(320px,80vw);padding:10px;border-radius:46px;background:#0c0c0c;border:1px solid rgba(255,255,255,0.14);box-shadow:0 30px 70px rgba(0,0,0,0.65),0 0 0 2px #1d1d1d inset;}
+.cs-phone::before{content:'';position:absolute;top:17px;left:50%;transform:translateX(-50%);width:78px;height:18px;border-radius:12px;background:#1a1a1a;z-index:5;pointer-events:none;}
+.cs-screen{position:relative;width:100%;border-radius:36px;overflow:hidden;background:#000;}
+.cs-screen::before{content:'';position:absolute;top:0;left:0;right:0;height:30px;background:#000;z-index:4;}
+.cs-screen iframe{position:absolute;top:30px;left:0;width:390px;height:844px;border:0;transform-origin:0 0;background:#fff;}
+.cs-tap{position:absolute;inset:0;z-index:6;display:flex;align-items:flex-end;justify-content:center;padding-bottom:26px;background:linear-gradient(to top,rgba(0,0,0,0.55),transparent 45%);cursor:pointer;border:0;color:#fff;font:800 0.85rem 'Barlow',sans-serif;}
+.cs-tap span{background:rgba(0,0,0,0.78);border:1px solid rgba(255,255,255,0.25);padding:10px 18px;border-radius:30px;backdrop-filter:blur(4px);}
+.cs-tap.off{display:none;}
+.cs-note{margin-top:16px;text-align:center;font-size:0.8rem;color:var(--text-muted);max-width:320px;line-height:1.5;}
+.cs-note strong{color:var(--text);display:block;font-size:0.86rem;margin-bottom:3px;}
+@media(max-width:900px){
+  .cs-case,.cs-case.flip{grid-template-columns:1fr;gap:34px;margin-bottom:64px;}
+  .cs-case.flip .cs-copy{order:0;}
+  .cs-copy{text-align:left;}
+}
+
 /* final cta with versus banner */
 .fc-banner{width:min(720px,94%);border-radius:20px;margin:0 auto 28px;display:block;box-shadow:0 25px 60px rgba(255,92,0,0.3);position:relative;z-index:2;}
 
@@ -695,6 +740,71 @@ h1,h2,h3{font-family:'Bebas Neue',sans-serif;letter-spacing:0.5px;}
   </div>
 </section>
 
+<!-- CASOS REALES -->
+<section id="casos">
+  <div class="cs-head">
+    <div class="pricing-eyebrow reveal">Así piden los clientes</div>
+    <h2 class="pricing-title reveal" style="font-size:clamp(1.9rem,3.6vw,2.6rem)">Dos negocios.<br>Dos menús <span class="grad">totalmente distintos.</span></h2>
+    <p class="pricing-sub reveal">Mismo sistema, pero cada uno con su marca, su forma de vender y sus propias reglas. Pruébalos aquí mismo, como si fueras cliente.</p>
+  </div>
+  <div class="cs-case sush reveal">
+    <div class="cs-copy">
+      <div class="cs-eyebrow">Caso real</div>
+      <div class="cs-brand">
+        <div class="cs-brand-logo"><img src="img/logo-sushilito.png" alt="Sushilito" loading="lazy"></div>
+        <div><div class="cs-brand-name">Sushilito</div><div class="cs-brand-tag">Sushi · Cd. Obregón y Navojoa</div></div>
+      </div>
+      <h3 class="cs-title">Cuatro sucursales.<br><span>Un solo menú.</span></h3>
+      <p class="cs-lead">Cada cliente elige su sucursal y el pedido llega al <strong>WhatsApp de esa sucursal</strong>, ya armado y con el total.</p>
+      <ul class="cs-list">
+        <li><div class="cs-ic">🏪</div><div><strong>Selector de sucursal</strong><small>Morelos, Guerrero, Tabasco y Navojoa, cada una con su propio WhatsApp.</small></div></li>
+        <li><div class="cs-ic">🍣</div><div><strong>Casi 80 productos bien ordenados</strong><small>Entradas, rollos, platillos, sopas, menú kids y bebidas.</small></div></li>
+        <li><div class="cs-ic">🔥</div><div><strong>Promos de hoy en portada</strong><small>La promo del día aparece arriba, con botón para agregarla de un toque.</small></div></li>
+        <li><div class="cs-ic">🛵</div><div><strong>Domicilio o recoger en sucursal</strong><small>Pagan en efectivo o por transferencia, y avisan con cuánto pagan.</small></div></li>
+        <li><div class="cs-ic">👤</div><div><strong>Cuenta del cliente</strong><small>Guardan sus datos para pedir más rápido y reciben promociones.</small></div></li>
+      </ul>
+      <a href="https://www.sushilitosmenu.com/" target="_blank" rel="noopener" class="cs-open">Abrir el menú de Sushilito →</a>
+    </div>
+    <div class="cs-phone-col">
+      <div class="cs-phone">
+        <div class="cs-screen" data-src="https://www.sushilitosmenu.com/">
+          <iframe title="Menú digital de Sushilito" loading="lazy" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"></iframe>
+          <button class="cs-tap" type="button" aria-label="Probar el menú de Sushilito"><span>👆 Toca para probar</span></button>
+        </div>
+      </div>
+      <div class="cs-note"><strong>Pruébalo aquí mismo</strong>Es el sitio real de Sushilito. Navega y arma un pedido como cliente, pero no lo envíes 🙂</div>
+    </div>
+  </div>
+  <div class="cs-case chila flip reveal">
+    <div class="cs-copy">
+      <div class="cs-eyebrow">Caso real</div>
+      <div class="cs-brand">
+        <div class="cs-brand-logo"><img src="img/logo-lachila.png" alt="La Chila" loading="lazy"></div>
+        <div><div class="cs-brand-name">La Chila</div><div class="cs-brand-tag">Desayunos y comida · Col. Bellavista</div></div>
+      </div>
+      <h3 class="cs-title">Un menú con<br><span>la actitud de La Chila.</span></h3>
+      <p class="cs-lead">Nada de plantilla genérica: amarillo, stickers y su tono de <strong>“Pásele, pásele”</strong>, con un monedero que hace que regresen.</p>
+      <ul class="cs-list">
+        <li><div class="cs-ic">🪙</div><div><strong>Monedero con 10% de regreso</strong><small>Se suscriben y acumulan saldo en cada compra para usarlo después.</small></div></li>
+        <li><div class="cs-ic">🍳</div><div><strong>Combos con precio claro</strong><small>Combos de desayuno y comida desde $120, listos para agregar.</small></div></li>
+        <li><div class="cs-ic">🛵</div><div><strong>Domicilio o recoger en tienda</strong><small>Para domicilio piden dirección, colonia y referencias.</small></div></li>
+        <li><div class="cs-ic">💳</div><div><strong>Efectivo o transferencia</strong><small>Datos bancarios con botón para copiar; el comprobante llega por WhatsApp.</small></div></li>
+        <li><div class="cs-ic">📝</div><div><strong>Notas del pedido</strong><small>Sin cebolla, extra salsa: el cliente escribe lo que quiera.</small></div></li>
+      </ul>
+      <a href="https://www.lachilamenu.com/" target="_blank" rel="noopener" class="cs-open">Abrir el menú de La Chila →</a>
+    </div>
+    <div class="cs-phone-col">
+      <div class="cs-phone">
+        <div class="cs-screen" data-src="https://www.lachilamenu.com/">
+          <iframe title="Menú digital de La Chila" loading="lazy" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"></iframe>
+          <button class="cs-tap" type="button" aria-label="Probar el menú de La Chila"><span>👆 Toca para probar</span></button>
+        </div>
+      </div>
+      <div class="cs-note"><strong>Pruébalo aquí mismo</strong>Es el sitio real de La Chila. Navega y arma un pedido como cliente, pero no lo envíes 🙂</div>
+    </div>
+  </div>
+</section>
+
 <!-- EJEMPLOS REALES -->
 <section id="ejemplos">
   <div class="ej-head">
@@ -784,5 +894,25 @@ h1,h2,h3{font-family:'Bebas Neue',sans-serif;letter-spacing:0.5px;}
   document.querySelectorAll('.reveal').forEach(function(el){ observer.observe(el); });
 </script>
 
+
+<script>
+(function(){
+  var screens=document.querySelectorAll('.cs-screen');
+  function fit(){
+    screens.forEach(function(s){
+      var f=s.querySelector('iframe'), k=s.clientWidth/390;
+      f.style.transform='scale('+k+')';
+      s.style.height=(844*k+30)+'px';
+    });
+  }
+  fit(); window.addEventListener('resize',fit);
+  var load=function(s){ var f=s.querySelector('iframe'); if(!f.getAttribute('src')) f.setAttribute('src',s.getAttribute('data-src')); };
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting){ load(e.target); io.unobserve(e.target); fit(); } });},{rootMargin:'400px'});
+    screens.forEach(function(s){io.observe(s);});
+  } else { screens.forEach(load); }
+  document.querySelectorAll('.cs-tap').forEach(function(b){ b.addEventListener('click',function(){ b.classList.add('off'); }); });
+})();
+</script>
 </body>
 </html>
